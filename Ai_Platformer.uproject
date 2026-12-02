@@ -17,8 +17,6 @@
 		}
 	],
 	"TargetPlatforms": [
-		"Android",
-		"Linux",
-		"Windows"
+		"Android"
 	]
 }
